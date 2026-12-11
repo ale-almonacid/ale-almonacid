@@ -1,4 +1,4 @@
-### Hi, I'm Ale 👋
+### Hi, I'm Alejandra
 
 I'm a Product Designer in Berlin. I design in Figma and build in React and TypeScript, so what I hand over is often already working code.
 
